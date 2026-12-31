@@ -1,0 +1,6 @@
+﻿-w /etc/passwd -p wa -k identity_changes
+-w /etc/group -p wa -k identity_changes
+-w /etc/shadow -p wa -k identity_changes
+-w /etc/sudoers -p wa -k privilege_changes
+-w /etc/sudoers.d/ -p wa -k privilege_changes
+-w /var/log/auth.log -p wa -k authentication_logs
